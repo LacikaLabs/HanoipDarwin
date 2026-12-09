@@ -22,10 +22,13 @@ The long-term target is a Darwin 26.5-based environment. This is a goal, not a c
 |---|---|
 | Device | Motorola Moto G60 |
 | Device codename | `hanoip` |
-| SoC | Qualcomm Snapdragon 732G family (SM6150 platform identifier to be validated against device data) |
+| SoC | Qualcomm Snapdragon 732G (SM7150 family) |
+| GPU | Qualcomm Adreno 618 |
 | Architecture | ARM64 |
 | Kernel family | Apple XNU / Darwin |
 | Intended OS target | Darwin 26.5 |
+
+Motorola identifies the Moto G60 as using the Snapdragon 732G. The SM7150 family identifier is reported by device specification sources; reconcile this with the exact board/device-tree identifiers before using it in low-level platform code.
 
 ## Repository layout
 
