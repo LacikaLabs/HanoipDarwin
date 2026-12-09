@@ -1,55 +1,40 @@
-# Prerequisites
-*.d
-
-# Object files
+# C / C++ / assembly build products
 *.o
-*.ko
-*.obj
+*.a
+*.so
+*.dylib
 *.elf
-
-# Linker output
-*.ilk
+*.bin
+*.img
 *.map
-*.exp
-
-# Precompiled Headers
+*.d
 *.gch
 *.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
+*.mod
+*.cmd
+*.ko
 *.dSYM/
 *.su
-*.idb
 *.pdb
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Kernel and project build output
+/build/
+/out/
+/artifacts/
+/.cache/
+*.log
 
-# debug information files
-*.dwo
+# Local developer configuration
+.env
+.env.*
+!.env.example
+*.local
+.vscode/
+.idea/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
